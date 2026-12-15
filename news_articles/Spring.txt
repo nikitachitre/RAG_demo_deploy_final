@@ -1,0 +1,4 @@
+Spring AI is a Spring-based application framework that simplifies integrating AI 
+models—such as OpenAI, Anthropic, Google, Microsoft, and local models like Ollama—into 
+Java and Spring Boot applications by providing portable APIs, chat clients, 
+vector-store support, and tools for building LLM-powered features.
