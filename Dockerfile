@@ -6,7 +6,9 @@ COPY requirements.txt .
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-COPY main.py agent.py ./
+COPY main.py ./
+COPY routers/ ./routers/
+COPY news_articles/ ./news_articles/
 
 ENV PORT=8080
 
